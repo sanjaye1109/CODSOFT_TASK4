@@ -42,16 +42,11 @@ After selecting the `v1` (label) and `v2` (message) columns from `spam.csv`:
 
 ### Run Locally
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/itzadi1307/CODSOFT_TASK4.git
-   cd CODSOFT_TASK4
-   ```
-2. Install dependencies:
+1. Install dependencies:
    ```bash
    pip install pandas scikit-learn jupyter
    ```
-3. Open and run `spam_detection.ipynb`:
+2. Open and run `spam_detection.ipynb`:
    ```bash
    jupyter notebook spam_detection.ipynb
    ```
